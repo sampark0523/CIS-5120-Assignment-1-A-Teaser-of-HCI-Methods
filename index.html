@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Penn Class Search — Static Opening</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="phone" role="main" aria-label="Opening screen mockup">
+    <div class="sysbar">
+      <img class="time-svg" src="assets/time-241.svg" alt="2:41" />
+      <span class="spacer"></span>
+      <img class="status-svg" src="assets/status-icons.svg" alt="" aria-hidden="true" />
+    </div>
+
+    <header class="appbar" aria-label="Penn header">
+      <div class="brand">
+        <img class="shield" src="assets/penn-shield.svg" alt="University of Pennsylvania shield" />
+        <img class="wordmark" src="assets/penn-wordmark.svg" alt="Penn" />
+      </div>
+      <img class="welcome" src="assets/welcome-sam.svg" alt="Welcome, Sam" />
+    </header>
+
+    <section class="content">
+      <h1 class="title">Search Classes</h1>
+
+      <label class="input">
+        <input type="text" value="Fall 2025" disabled aria-label="Term (static)" />
+      </label>
+
+      <label class="input">
+        <input type="text" placeholder="Title, Subject, Instructor..." disabled aria-label="Query (static)" />
+      </label>
+
+      <button class="btn primary" aria-disabled="true" title="Static button — no action">Search</button>
+
+      <div class="pager" role="presentation" aria-hidden="true">
+        <div class="dots">
+          <span class="circle"></span>
+          <span class="circle"></span>
+          <span class="circle"></span>
+        </div>
+        <span class="arrow arrow-right" aria-hidden="true">›</span>
+      </div>
+
+      <h2 class="cart">Cart</h2>
+
+      <div class="course-list">
+        <div class="row">
+          <span class="code">CIS 1200</span>
+          <span class="name">Programming Language and Techniques I</span>
+        </div>
+        <div class="row">
+          <span class="code">CIS 1905</span>
+          <span class="name">Rust Programming</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
